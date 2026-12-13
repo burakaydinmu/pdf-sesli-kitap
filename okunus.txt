@@ -1,0 +1,9 @@
+# Kendi okunuş sözlüğün: program bir sözcüğü yanlış okuyorsa buraya ekle.
+# Biçim:  yazılış = okunuş      (# ile başlayan satırlar yok sayılır)
+# Büyük / küçük harf ayrımı vardır. Sık kullanılan kısaltmalar (vb., Dr., TBMM…) programın içinde hazırdır.
+# Örnekler (baştaki # işaretini silince geçerli olur):
+
+# Shakespeare = Şekspir
+# Newton = Nivtın
+# Excel = Eksel
+# YouTube = Yutub

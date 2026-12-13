@@ -1,0 +1,6 @@
+# torch ayrıca kurulur (işlemci sürümü): pip install torch --index-url https://download.pytorch.org/whl/cpu
+numpy
+pypdf
+lameenc
+ema-lightning==1.1.2
+antalia-mini==1.0.1
